@@ -36,6 +36,8 @@ namespace E_Commerce.Infrastructure.Seeding
                 throw;
             }
         }
+
+
         private async Task SeedIfEmptyAsync<T>(string root,string FileName,CancellationToken ct=default)where T:class
         {
             if (await dbContext.Set<T>().AnyAsync(ct)) return;

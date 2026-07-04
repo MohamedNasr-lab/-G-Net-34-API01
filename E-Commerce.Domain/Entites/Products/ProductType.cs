@@ -11,5 +11,8 @@ namespace E_Commerce.Domain.Entites.Products
     {
         public string Name { get; set; } = default!;
 
+
+         
+
     }
 }

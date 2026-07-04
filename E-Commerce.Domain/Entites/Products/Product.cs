@@ -17,7 +17,9 @@ namespace E_Commerce.Domain.Entites.Products
 
         public decimal Price { get; set; } 
 
+
         public ProductType ProductType { get; set; } = default!;
+
 
         public int TypeId {  get; set; }
 

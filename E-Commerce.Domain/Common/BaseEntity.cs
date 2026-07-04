@@ -11,5 +11,6 @@ namespace E_Commerce.Domain.Common
         public Tkey Id { get; set; } = default!;
 
 
+
     }
 }
